@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Love ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:black;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+button{
+padding:15px 25px;
+font-size:18px;
+background:red;
+color:white;
+border:none;
+border-radius:10px;
+}
+img{
+width:85%;
+margin-top:20px;
+border-radius:15px;
+}
+.heart{
+position:fixed;
+top:-10px;
+color:red;
+animation:fall 5s linear infinite;
+}
+@keyframes fall{
+to{transform:translateY(110vh);}
+}
+</style>
+</head>
+<body>
+
+<h1>Hey Love ❤️</h1>
+<p>Open this on 14 Feb</p>
+<button onclick="show()">Tap to enter our world</button>
+
+<div id="main" style="display:none">
+<h2>Yash ❤️ Forever</h2>
+
+<img src="IMAGE1">
+<p>From strangers to my favorite person.</p>
+
+<img src="IMAGE2">
+<p>You are my safest place.</p>
+
+<img src="IMAGE3">
+<p>Every memory with you is magic.</p>
+
+<h2>Will you be my forever Valentine? 💍</h2>
+
+<audio autoplay loop>
+<source src="MUSICLINK" type="audio/mp3">
+</audio>
+</div>
+
+<script>
+function show(){
+document.getElementById('main').style.display='block';
+}
+
+setInterval(()=>{
+let heart=document.createElement('div');
+heart.className='heart';
+heart.style.left=Math.random()*100+'vw';
+heart.innerHTML='❤️';
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),5000);
+},500);
+</script>
+
+</body>
+  </html>
+  
